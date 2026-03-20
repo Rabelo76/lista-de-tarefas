@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Tarefas</h1>
+    <input type="text" class="tarefa" placeholder="Tarefa 1">
+    <input type="text" class="tarefa" placeholder="Tarefa 2">
+    <input type="text" class="tarefa" placeholder="Tarefa 3">
+    <input type="text" class="tarefa" placeholder="Tarefa 4">
+    
+    <br><br>
+
+    <button onclick="salvarTarefa()">Salvar Tarefas</button>
+    <button onclick="limparTudo()">Limpar Tudo</button>
+
+    <div id="lista">
+        <p class="resultado">Carregando...</p>
+        <p class="resultado">Carregando...</p>
+        <p class="resultado">Carregando...</p>
+        <p class="resultado">Carregando...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
